@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Najma Akter Lopa | CSE Researcher &amp; Aspiring Lecturer</title>
+  <!-- SEO: if you deploy to a different URL, replace https://najma-lopa.github.io/Najma-Lopa/ below -->
+  <meta name="description" content="Najma Akter Lopa: CSE graduate from HSTU (CGPA 3.819, 4th in batch), Research Assistant in Machine Learning and Explainable AI for healthcare, with IEEE publications. Open to Lecturer positions in Computer Science and Engineering." />
+  <meta name="keywords" content="Najma Akter Lopa, Lecturer, Computer Science, CSE, HSTU, Machine Learning, Explainable AI, XAI, Clinical Decision Support, Research, Bangladesh" />
+  <meta name="author" content="Najma Akter Lopa" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0a0b14" />
+  <link rel="canonical" href="https://najma-lopa.github.io/Najma-Lopa/" />
+
+  <!-- Open Graph (LinkedIn, Facebook) -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Najma Akter Lopa" />
+  <meta property="og:url" content="https://najma-lopa.github.io/Najma-Lopa/" />
+  <meta property="og:title" content="Najma Akter Lopa | CSE Researcher &amp; Aspiring Lecturer" />
+  <meta property="og:description" content="CGPA 3.819 (4th in batch) · 3× Dean's Award · IEEE publications in Explainable AI for healthcare · Open to Lecturer positions in CSE." />
+  <meta property="og:image" content="https://najma-lopa.github.io/Najma-Lopa/my.jpg" />
+  <meta property="og:image:alt" content="Photo of Najma Akter Lopa" />
+  <meta property="profile:first_name" content="Najma Akter" />
+  <meta property="profile:last_name" content="Lopa" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Najma Akter Lopa | CSE Researcher &amp; Aspiring Lecturer" />
+  <meta name="twitter:description" content="IEEE publications in Explainable AI for healthcare · CGPA 3.819 · Open to Lecturer positions in CSE." />
+  <meta name="twitter:image" content="https://najma-lopa.github.io/Najma-Lopa/my.jpg" />
+
+  <!-- Structured data for Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Najma Akter Lopa",
+    "url": "https://najma-lopa.github.io/Najma-Lopa/",
+    "image": "https://najma-lopa.github.io/Najma-Lopa/my.jpg",
+    "jobTitle": "Research Assistant, Aspiring Lecturer in CSE",
+    "email": "mailto:najmalopa510@gmail.com",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Hajee Mohammad Danesh Science and Technology University" },
+    "knowsAbout": ["Machine Learning", "Explainable AI", "Clinical Decision Support", "Deep Learning", "Educational Data Mining"],
+    "sameAs": ["https://www.linkedin.com/in/najma-lopa-22baa2329/", "https://github.com/Najma-Lopa", "https://codeforces.com/profile/Lopa-10", "https://leetcode.com/u/Lopa001/"]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%236366f1'/><text x='50' y='66' font-size='46' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>NL</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="intro">
+      <div class="intro-mono"><div class="loader-ring"></div><span>NL</span></div>
+      <p class="intro-name"><span style="--i:0">N</span><span style="--i:1">a</span><span style="--i:2">j</span><span style="--i:3">m</span><span style="--i:4">a</span><span class="sp"></span><span style="--i:6">A</span><span style="--i:7">k</span><span style="--i:8">t</span><span style="--i:9">e</span><span style="--i:10">r</span><span class="sp"></span><span style="--i:12" class="g">L</span><span style="--i:13" class="g">o</span><span style="--i:14" class="g">p</span><span style="--i:15" class="g">a</span></p>
+      <p class="intro-sub">CSE Researcher · Aspiring Lecturer</p>
+      <div class="intro-bar"><i></i></div>
+    </div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div id="progress"></div>
+
+  <!-- Background -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="cursor-glow"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo"><span>N</span>ajma<em>.</em></a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="story.html" class="story-link">✦ Story</a></li>
+        <li><a href="#highlights">Highlights</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#awards">Awards</a></li>
+                <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="cv.pdf" class="btn nav-cv" download><i class="fa-solid fa-download"></i> CV</a>
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <div class="avail reveal"><span class="pulse"></span> Open to Lecturer positions in CSE</div>
+        <p class="eyebrow reveal">Hello, I am</p>
+        <h1 class="hero-name" aria-label="Najma Akter Lopa"><span class="hn">Najma</span> <span class="hn">Akter</span> <span class="hn grad">Lopa</span></h1>
+        <h2 class="typing reveal"><span id="typed"></span><span class="caret">|</span></h2>
+        <p class="lead reveal">
+          CSE graduate from <strong>HSTU</strong> (CGPA 3.819, ranked 4th in batch) and Research Assistant working on
+          <strong>Machine Learning</strong>, <strong>Explainable AI</strong> and <strong>Clinical Decision Support</strong>.
+          I aim to serve as a <strong>Lecturer in Computer Science &amp; Engineering</strong>, bringing research into the classroom.
+        </p>
+        <div class="hero-btns reveal">
+          <a href="story.html" class="btn primary" data-cursor="Play"><i class="fa-solid fa-play"></i> Watch My Story</a>
+          <a href="#highlights" class="btn ghost"><i class="fa-solid fa-star"></i> Why Hire Me</a>
+          <a href="#research" class="btn ghost"><i class="fa-solid fa-flask"></i> Publications</a>
+          <a href="cv.pdf" class="btn ghost" download><i class="fa-solid fa-file-arrow-down"></i> Download CV</a>
+        </div>
+        <div class="socials reveal">
+          <a href="https://www.linkedin.com/in/najma-lopa-22baa2329/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/Najma-Lopa" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://codeforces.com/profile/Lopa-10" target="_blank" rel="noopener" aria-label="Codeforces"><i class="fa-solid fa-code"></i></a>
+          <a href="https://leetcode.com/u/Lopa001/" target="_blank" rel="noopener" aria-label="LeetCode"><i class="fa-solid fa-laptop-code"></i></a>
+          <a href="mailto:najmalopa510@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="photo-wrap" id="tiltPhoto">
+          <div class="ring"></div>
+          <div class="orbit" aria-hidden="true">
+            <span style="--d:0"><i class="fa-brands fa-python"></i></span>
+            <span style="--d:1"><i class="fa-solid fa-brain"></i></span>
+            <span style="--d:2"><i class="fa-brands fa-java"></i></span>
+            <span style="--d:3"><i class="fa-solid fa-chart-line"></i></span>
+            <span style="--d:4"><i class="fa-solid fa-database"></i></span>
+          </div>
+          <div class="photo">
+            <img src="my.jpg" alt="Najma Akter Lopa" id="profileImg" />
+            <div class="photo-fallback">NL</div>
+          </div>
+          <div class="badge b1"><i class="fa-solid fa-award"></i> 3× Dean's Award</div>
+          <div class="badge b2"><i class="fa-solid fa-brain"></i> XAI Researcher</div>
+          <div class="badge b3"><i class="fa-solid fa-trophy"></i> Hackathon Winner</div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Machine Learning</span><b>✦</b><span>Explainable AI</span><b>✦</b><span>Clinical Decision Support</span><b>✦</b><span>IEEE Publications</span><b>✦</b><span>Data Structures &amp; Algorithms</span><b>✦</b><span>Deep Learning</span><b>✦</b><span>Educational Data Mining</span><b>✦</b><span>Competitive Programming</span><b>✦</b>
+        <span>Machine Learning</span><b>✦</b><span>Explainable AI</span><b>✦</b><span>Clinical Decision Support</span><b>✦</b><span>IEEE Publications</span><b>✦</b><span>Data Structures &amp; Algorithms</span><b>✦</b><span>Deep Learning</span><b>✦</b><span>Educational Data Mining</span><b>✦</b><span>Competitive Programming</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- ================= HIGHLIGHTS (Why hire me) ================= -->
+    <section id="highlights" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">At a glance</span>
+        <h2>Why I am a strong <span class="grad">Lecturer candidate</span></h2>
+        <p class="sub">The academic record, research output and leadership a CSE department looks for.</p>
+      </div>
+      <div class="bento">
+        <div class="tile t-cgpa glow-border reveal">
+          <i class="fa-solid fa-graduation-cap t-ico"></i>
+          <p class="t-label">Academic Excellence</p>
+          <div class="cgpa-ring">
+            <svg viewBox="0 0 120 120"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+              <circle cx="60" cy="60" r="52" class="track-c"/><circle cx="60" cy="60" r="52" class="fill-c" style="--p:0.955"/></svg>
+            <div><h3 data-count="3.819" data-decimals="3">0</h3><small>/ 4.00 CGPA</small></div>
+          </div>
+          <p class="t-big">Ranked <span class="grad">4th</span> in Batch</p>
+          <p class="t-note">B.Sc. in CSE, HSTU · GPA 5.00 in both SSC &amp; HSC</p>
+        </div>
+
+        <div class="tile t-dean glow-border reveal">
+          <i class="fa-solid fa-medal t-ico gold"></i>
+          <p class="t-label">Honorable Dean's Award</p>
+          <h3 class="t-num"><span data-count="3">0</span>×</h3>
+          <p class="t-note">Faculty of CSE, HSTU · 2023, 2024, 2025–26</p>
+        </div>
+
+        <div class="tile t-pubs glow-border reveal">
+          <i class="fa-solid fa-book-open-reader t-ico"></i>
+          <p class="t-label">Research Output</p>
+          <h3 class="t-num"><span data-count="6">0</span></h3>
+          <p class="t-note">2 IEEE conference papers · 1 under review (IEEE) · 1 public dataset · 2 extended abstracts</p>
+        </div>
+
+        <div class="tile t-ra glow-border reveal">
+          <i class="fa-solid fa-flask-vial t-ico"></i>
+          <p class="t-label">Research Assistant</p>
+          <h3 class="t-mid">1+ year at HSTU</h3>
+          <p class="t-note">Medical ML, Deep Learning &amp; XAI with real-time Decision Support Systems</p>
+        </div>
+
+        <div class="tile t-thesis glow-border reveal">
+          <i class="fa-solid fa-scroll t-ico"></i>
+          <p class="t-label">Undergraduate Theses</p>
+          <h3 class="t-num"><span data-count="2">0</span></h3>
+          <p class="t-note">Both defended · turned into an IEEE paper and a published dataset</p>
+        </div>
+
+        <div class="tile t-lead glow-border reveal">
+          <i class="fa-solid fa-people-group t-ico"></i>
+          <p class="t-label">Leadership &amp; Mentoring</p>
+          <h3 class="t-mid">IEEE CS · Programmers Arena · HSTURS</h3>
+          <p class="t-note">Organising programming clubs and student research communities</p>
+        </div>
+
+        <div class="tile t-win glow-border reveal">
+          <i class="fa-solid fa-trophy t-ico gold"></i>
+          <p class="t-label">Competitions</p>
+          <h3 class="t-mid">Hackathon Winner · Scholars' Summit Runner-up</h3>
+          <p class="t-note">Plus divisional programming contest and project showcase placements</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">01 · About</span>
+        <h2>Teaching through <span class="grad">research</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass reveal">
+          <h3><i class="fa-solid fa-bullseye"></i> Objective</h3>
+          <p>
+            To pursue an academic career as a Lecturer in Computer Science and Engineering, contributing to quality
+            teaching, student development, and impactful research. My interests include Machine Learning, Explainable AI,
+            Artificial Intelligence, and Software Development, supported by research publications and practical
+            development experience.
+          </p>
+          <div class="chips">
+            <span>Machine Learning</span><span>Explainable AI</span><span>Medical AI</span>
+            <span>Decision Support Systems</span><span>Software Development</span>
+          </div>
+        </div>
+        <div class="about-card glass reveal">
+          <h3><i class="fa-solid fa-briefcase"></i> Experience</h3>
+          <div class="exp">
+            <div class="exp-top">
+              <h4>Research Assistant</h4>
+              <span class="date">Aug 2025 – Sep 2026</span>
+            </div>
+            <p class="org">Hajee Mohammad Danesh Science and Technology University (HSTU)</p>
+            <p>
+              Conducted research in Medical ML, DL and XAI, focusing on medical data analysis and real-time Decision
+              Support Systems (DSS). Contributed to data collection, preprocessing, model development and evaluation
+              under the supervision of <strong>Pankaj Bhowmik</strong>, Assistant Professor, Dept. of CSE.
+            </p>
+          </div>
+          <div class="info-list">
+            <p><i class="fa-solid fa-location-dot"></i> Dinajpur, Bangladesh</p>
+            <p><i class="fa-solid fa-flag"></i> Bangladeshi</p>
+            <p><i class="fa-solid fa-language"></i> Bangla, English</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section id="education" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">02 · Education</span>
+        <h2>Academic <span class="grad">journey</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="t-item reveal">
+          <div class="t-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="t-card glass">
+            <span class="date">Mar 2022 – Sep 2026</span>
+            <h3>B.Sc. in Computer Science and Engineering</h3>
+            <p class="org">Hajee Mohammad Danesh Science and Technology University, Dinajpur</p>
+            <div class="pill-row"><span class="pill">CGPA 3.819 / 4.00</span><span class="pill gold">Ranked 4th in Batch</span></div>
+          </div>
+        </div>
+        <div class="t-item reveal">
+          <div class="t-dot"><i class="fa-solid fa-school"></i></div>
+          <div class="t-card glass">
+            <span class="date">2018 – 2021</span>
+            <h3>Higher Secondary Certificate (Science)</h3>
+            <p class="org">Dinajpur Government College, Dinajpur</p>
+            <div class="pill-row"><span class="pill">GPA 5.00 / 5.00</span></div>
+          </div>
+        </div>
+        <div class="t-item reveal">
+          <div class="t-dot"><i class="fa-solid fa-book-open"></i></div>
+          <div class="t-card glass">
+            <span class="date">2016 – 2018</span>
+            <h3>Secondary School Certificate (Science)</h3>
+            <p class="org">Betura B.L High School, Dinajpur</p>
+            <div class="pill-row"><span class="pill">GPA 5.00 / 5.00</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESEARCH ================= -->
+    <section id="research" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">03 · Research</span>
+        <h2>Publications &amp; <span class="grad">contributions</span></h2>
+        <p class="sub">Research on explainable, responsible AI for healthcare and education.</p>
+      </div>
+
+      <div class="interests reveal">
+        <div class="interest glass"><i class="fa-solid fa-heart-pulse"></i><h4>Medical AI</h4><p>Cardiovascular, sleep disorder and depression risk assessment</p></div>
+        <div class="interest glass"><i class="fa-solid fa-magnifying-glass-chart"></i><h4>Explainable AI</h4><p>SHAP and LIME driven, transparent clinical models</p></div>
+        <div class="interest glass"><i class="fa-solid fa-user-doctor"></i><h4>Decision Support</h4><p>Real-time clinical decision support systems</p></div>
+        <div class="interest glass"><i class="fa-solid fa-chart-line"></i><h4>Educational Data Mining</h4><p>Learning analytics and student wellbeing</p></div>
+      </div>
+
+      <div class="pub-summary reveal">
+        <div><b data-count="2">0</b><span>IEEE Conference Papers</span></div>
+        <div><b data-count="1">0</b><span>Under Review (IEEE)</span></div>
+        <div><b data-count="1">0</b><span>Public Dataset (DOI)</span></div>
+        <div><b data-count="2">0</b><span>Extended Abstracts</span></div>
+        <div><b data-count="2">0</b><span>Defended Theses</span></div>
+      </div>
+
+      <div class="filters reveal" id="pubFilters">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="conference">Conference</button>
+        <button data-filter="review">Under Review</button>
+        <button data-filter="dataset">Dataset</button>
+        <button data-filter="abstract">Extended Abstract</button>
+        <button data-filter="thesis">Thesis</button>
+      </div>
+
+      <!-- Summaries in data-summary are short drafts written from the titles: please check and edit them. Optional: add data-img="images/c1.png" to show a figure in the popup. -->
+      <div class="pubs" id="pubList">
+        <article class="pub glass reveal" data-icon="fa-heart-pulse" data-summary="This work proposes an explainable machine learning framework for estimating cardiovascular disease risk from clinical records. It uses XAI methods such as SHAP and LIME so that clinicians can see which factors drive each prediction, and connects the model to a clinical decision support interface aimed at responsible use in practice." data-type="conference">
+          <div class="pub-tag c">C.1</div>
+          <div class="pub-body">
+            <div class="pub-meta"><span class="type">Conference · IEEE</span><span class="status ok">Accepted</span><span class="status first"><i class="fa-solid fa-pen-nib"></i> First Author</span></div>
+            <h3>Towards Responsible Clinical AI: An XAI-Driven Framework for Cardiovascular Disease Risk Assessment with Clinical Decision Support</h3>
+            <p class="authors"><b>Najma Akter Lopa</b>, Sultan Mahamud Opu, Md. Tanvir Ahmmed Shuvo and Pankaj Bhowmik</p>
+            <p class="venue">29th International Conference on Computer and Information Technology (ICCIT 2026), IEEE</p>
+            <button class="pub-more" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+          </div>
+        </article>
+
+        <article class="pub glass reveal" data-icon="fa-bed" data-summary="Using primary survey data collected from Bangladeshi university students, this study applies machine learning to identify sleep disorder risk from clinical and behavioural indicators. It compares several classifiers and uses explainability tools to highlight the factors most linked to poor sleep. Based on the authors&#39; undergraduate thesis." data-type="conference">
+          <div class="pub-tag c">C.2</div>
+          <div class="pub-body">
+            <div class="pub-meta"><span class="type">Conference · IEEE</span><span class="status ok">Published</span><span class="status first"><i class="fa-solid fa-pen-nib"></i> First Author</span></div>
+            <h3>AI-Driven Analysis of Sleep Disorders in Bangladeshi University Students Using Clinical and Behavioral Insights</h3>
+            <p class="authors"><b>Najma Akter Lopa</b>, Sultan Mahamud Opu, Sourav Roy, Mst. Ifat Zahan Soma and Pankaj Bhowmik (2026)</p>
+            <p class="venue">5th IEEE International Conference on Electrical, Computer &amp; Telecommunication Engineering (ICECTE 2026) · Thesis-based</p>
+            <a class="pub-link" href="https://doi.org/10.1109/ICECTE69292.2026.11429299" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i> DOI: 10.1109/ICECTE69292.2026.11429299</a>
+            <button class="pub-more" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+          </div>
+        </article>
+
+        <article class="pub glass reveal" data-icon="fa-brain" data-summary="This study evaluates AI models for early depression screening and risk assessment among higher education students, comparing machine learning approaches and examining how reliably they can flag students who may need support." data-type="review">
+          <div class="pub-tag u">U.1</div>
+          <div class="pub-body">
+            <div class="pub-meta"><span class="type">Conference · IEEE</span><span class="status wait">Under Review</span></div>
+            <h3>Evaluating AI-Driven Early Depression Screening and Risk Assessment in Higher Education</h3>
+            <p class="authors">Sultan Mahamud Opu, <b>Najma Akter Lopa</b> and Pankaj Bhowmik</p>
+            <p class="venue">7th International Conference on Electrical Engineering and Information &amp; Communication Technology (ICEEICT 2027), IEEE</p>
+            <button class="pub-more" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+          </div>
+        </article>
+
+        <article class="pub glass reveal" data-icon="fa-database" data-summary="A cross-sectional dataset of sleep disorder indicators collected from Bangladeshi university students, covering clinical, lifestyle and behavioural variables. It was released openly on Mendeley Data so other researchers can reproduce and extend the analysis." data-type="dataset">
+          <div class="pub-tag d">D.1</div>
+          <div class="pub-body">
+            <div class="pub-meta"><span class="type">Dataset · Mendeley Data</span><span class="status ok">Published</span><span class="status first"><i class="fa-solid fa-pen-nib"></i> First Author</span></div>
+            <h3>A Cross-Sectional Dataset of Sleep Disorder Indicators Among Bangladeshi University Students</h3>
+            <p class="authors"><b>Najma Akter Lopa</b>, Sultan Mahamud Opu, Sourav Roy, Mst. Ifat Zahan Soma and Pankaj Bhowmik (2026)</p>
+            <p class="venue">Mendeley Data, V1 · Thesis-based Primary Dataset</p>
+            <a class="pub-link" href="https://doi.org/10.17632/9djgjvtj8d.1" target="_blank" rel="noopener"><i class="fa-solid fa-database"></i> DOI: 10.17632/9djgjvtj8d.1</a>
+            <button class="pub-more" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+          </div>
+        </article>
+
+        <article class="pub glass reveal" data-icon="fa-magnifying-glass-chart" data-summary="An extended abstract on early depression detection in academic settings. It applies machine learning guided by explainable AI to data from Bangladeshi university students, and won Runner-up at Scholars&#39; Summit 2025." data-type="abstract">
+          <div class="pub-tag e">E.1</div>
+          <div class="pub-body">
+            <div class="pub-meta"><span class="type">Extended Abstract</span><span class="status ok">Accepted · Runner-up</span></div>
+            <h3>Enhancing Early Detection of Depression in Academic Settings: An XAI-Guided Machine Learning Approach for Bangladeshi University Students</h3>
+            <p class="authors">Sourav Roy, <b>Najma Akter Lopa</b>, Sultan Mahamud Opu, Shafiqul Islam Sazu, Md. Ridwanur Rahman Shuvo, Raghubir Chaudhary, Ashis Kumar Mandal and Pankaj Bhowmik</p>
+            <p class="venue">Scholars' Summit 2025, HSTU Research Society</p>
+            <a class="pub-link" href="https://drive.google.com/file/d/1l0FPSkxSF2AdGKcCXMo7M-l-yUClJzQB/view?usp=drive_link" target="_blank" rel="noopener"><i class="fa-solid fa-certificate"></i> Certificate</a>
+            <button class="pub-more" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+          </div>
+        </article>
+
+        <article class="pub glass reveal" data-icon="fa-bed" data-summary="An extended abstract outlining an AI-driven framework for predicting sleep disorders from clinical and behavioural data, presented at the RUEC 1st International Research Conference." data-type="abstract">
+          <div class="pub-tag e">E.2</div>
+          <div class="pub-body">
+            <div class="pub-meta"><span class="type">Extended Abstract</span><span class="status ok">Accepted</span><span class="status first"><i class="fa-solid fa-pen-nib"></i> First Author</span></div>
+            <h3>Towards an AI-Driven Framework for Effective Sleep Disorder Prediction Analyzing Clinical and Behavioral Insights</h3>
+            <p class="authors"><b>Najma Akter Lopa</b>, Sultan Mahamud Opu, Sourav Roy and Pankaj Bhowmik</p>
+            <p class="venue">RUEC 1st International Research Conference (2025)</p>
+            <a class="pub-link" href="https://drive.google.com/file/d/1w2dcTXStMRmEuqYY3RzYITRKOpFuJPDT/view?usp=drive_link" target="_blank" rel="noopener"><i class="fa-solid fa-certificate"></i> Certificate</a>
+            <button class="pub-more" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+          </div>
+        </article>
+
+        <article class="pub glass reveal" data-icon="fa-scroll" data-summary="Undergraduate thesis (Level 4, Semester II) that collected primary data on sleep among university students, built machine learning models for risk assessment, and developed an AI-based clinical decision support prototype. It led to the ICECTE 2026 paper and the public dataset." data-type="thesis">
+          <div class="pub-tag t">T.1</div>
+          <div class="pub-body">
+            <div class="pub-meta"><span class="type">Undergraduate Thesis · L4 S2</span><span class="status ok">Defense Completed</span><span class="status first"><i class="fa-solid fa-pen-nib"></i> First Author</span></div>
+            <h3>Sleep Disorder Risk Assessment and AI-Based Clinical Decision Support Among University Students</h3>
+            <p class="authors"><b>Najma Akter Lopa</b>, Sultan Mahamud Opu, Sourav Roy (2026)</p>
+            <p class="venue">B.Sc. (Engg.) in CSE, HSTU · Supervised by Pankaj Bhowmik and Dr. Masud Ibn Afjal</p>
+            <button class="pub-more" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+          </div>
+        </article>
+
+        <article class="pub glass reveal" data-icon="fa-chart-column" data-summary="Undergraduate thesis (Level 4, Semester I) that uses educational data mining to compare programming skill outcomes across genders and to identify factors behind the gap." data-type="thesis">
+          <div class="pub-tag t">T.2</div>
+          <div class="pub-body">
+            <div class="pub-meta"><span class="type">Undergraduate Thesis · L4 S1</span><span class="status ok">Defense Completed</span><span class="status first"><i class="fa-solid fa-pen-nib"></i> First Author</span></div>
+            <h3>A Comparative Analysis of Gender Disparity in Programming Skills Using Educational Data Mining</h3>
+            <p class="authors"><b>Najma Akter Lopa</b>, Sultan Mahamud Opu, Sourav Roy (2025)</p>
+            <p class="venue">B.Sc. (Engg.) in CSE, HSTU · Supervised by Pankaj Bhowmik and Dr. Masud Ibn Afjal</p>
+            <button class="pub-more" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= JOURNEY ================= -->
+    <section id="journey" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">Journey</span>
+        <h2>Research &amp; <span class="grad">milestones</span></h2>
+        <p class="sub">From first year at HSTU to IEEE publications, year by year.</p>
+      </div>
+      <div class="journey" id="journeyLine">
+        <div class="j-line"><i id="jFill"></i></div>
+        <div class="j-item reveal">
+          <div class="j-year">2022</div>
+          <div class="j-card glass">
+            <div class="j-ev"><i class="fa-solid fa-graduation-cap"></i><p>Started <b>B.Sc. in Computer Science &amp; Engineering</b> at HSTU</p></div>
+          </div>
+        </div>
+
+        <div class="j-item reveal">
+          <div class="j-year">2023</div>
+          <div class="j-card glass">
+            <div class="j-ev"><i class="fa-solid fa-medal gold"></i><p><b>Honorable Dean's Award</b>, Faculty of CSE</p></div>
+            <div class="j-ev"><i class="fa-solid fa-users"></i><p>Executive Committee Member, <b>HSTU Research Society</b> (2023–24)</p></div>
+          </div>
+        </div>
+
+        <div class="j-item reveal">
+          <div class="j-year">2024</div>
+          <div class="j-card glass">
+            <div class="j-ev"><i class="fa-solid fa-medal gold"></i><p><b>Honorable Dean's Award</b>, second time</p></div>
+            <div class="j-ev"><i class="fa-solid fa-code"></i><p><b>12th place</b>, Rangpur Divisional Collegiate Programming Contest (BRUR)</p></div>
+            <div class="j-ev"><i class="fa-solid fa-users"></i><p>Executive Committee Member, <b>Programmers Arena</b></p></div>
+            <div class="j-ev"><i class="fa-solid fa-laptop-code"></i><p>Built <b>Classroom Allocation System</b> and <b>IT Job Guide Line</b> (JavaFX)</p></div>
+          </div>
+        </div>
+
+        <div class="j-item reveal">
+          <div class="j-year">2025</div>
+          <div class="j-card glass">
+            <div class="j-ev"><i class="fa-solid fa-flask-vial"></i><p>Joined HSTU as <b>Research Assistant</b> in Medical ML &amp; XAI (Aug)</p></div>
+            <div class="j-ev"><i class="fa-solid fa-scroll"></i><p>Defended thesis on <b>gender disparity in programming skills</b> (Educational Data Mining)</p></div>
+            <div class="j-ev"><i class="fa-solid fa-award gold"></i><p><b>Runner-up</b>, Scholars' Summit 2025 with an XAI depression detection study</p></div>
+            <div class="j-ev"><i class="fa-solid fa-file-lines"></i><p>Extended abstract accepted at <b>RUEC 1st International Research Conference</b></p></div>
+            <div class="j-ev"><i class="fa-solid fa-star gold"></i><p><b>4th place</b>, Rangpur Divisional Project Showcasing · <b>11th</b>, Divisional Programming Contest (HSTU) · KUET IUPC</p></div>
+            <div class="j-ev"><i class="fa-solid fa-users"></i><p>Publication &amp; IT Secretary, then <b>Office Secretary</b>, Programmers Arena</p></div>
+          </div>
+        </div>
+
+        <div class="j-item reveal">
+          <div class="j-year">2026</div>
+          <div class="j-card glass">
+            <div class="j-ev"><i class="fa-solid fa-book-open-reader"></i><p>First-author <b>IEEE ICECTE 2026</b> paper on sleep disorders, published</p></div>
+            <div class="j-ev"><i class="fa-solid fa-database"></i><p>Released a <b>public sleep disorder dataset</b> on Mendeley Data (DOI)</p></div>
+            <div class="j-ev"><i class="fa-solid fa-heart-pulse"></i><p>First-author <b>IEEE ICCIT 2026</b> paper on cardiovascular risk XAI, accepted</p></div>
+            <div class="j-ev"><i class="fa-solid fa-scroll"></i><p>Defended thesis on <b>AI-based sleep disorder decision support</b></p></div>
+            <div class="j-ev"><i class="fa-solid fa-trophy gold"></i><p><b>Winner</b>, Hacktoberfest Hack Day Dinajpur (Best Open-Source AI Project)</p></div>
+            <div class="j-ev"><i class="fa-solid fa-medal gold"></i><p><b>Dean's Award</b> for the third time · Publicity Coordinator, <b>IEEE Computer Society</b> HSTU</p></div>
+            <div class="j-ev"><i class="fa-solid fa-user-graduate"></i><p>Graduated B.Sc. in CSE with <b>CGPA 3.819, 4th in batch</b> (Sep)</p></div>
+          </div>
+        </div>
+
+        <div class="j-item reveal now">
+          <div class="j-year">Now</div>
+          <div class="j-card glass">
+            <div class="j-ev"><i class="fa-solid fa-hourglass-half"></i><p>Paper on AI-driven depression screening under review at <b>IEEE ICEEICT 2027</b></p></div>
+            <div class="j-ev"><i class="fa-solid fa-chalkboard-user"></i><p>Seeking a <b>Lecturer position in CSE</b></p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TEACHING ================= -->
+    <section id="teaching" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">04 · Teaching</span>
+        <h2>Ready to <span class="grad">teach</span></h2>
+        <p class="sub">How I plan to teach, and the courses I am prepared to take.</p>
+      </div>
+      <div class="teach-grid">
+        <div class="philosophy glass reveal">
+          <i class="fa-solid fa-quote-left q"></i>
+          <h3>Teaching Philosophy</h3>
+          <p>I believe students learn computer science best by building things. I want to connect every concept to a working
+          program or a real dataset, the way my own research turned clinical data into usable decision support tools.
+          I aim to keep classes interactive, give clear and timely feedback, and bring undergraduates into research early,
+          as my supervisors did for me.</p>
+          <ul class="pillars">
+            <li><i class="fa-solid fa-code"></i><div><b>Learning by doing</b><span>Labs, mini-projects and live coding</span></div></li>
+            <li><i class="fa-solid fa-microscope"></i><div><b>Research-led teaching</b><span>Current ML and XAI examples in class</span></div></li>
+            <li><i class="fa-solid fa-hand-holding-heart"></i><div><b>Student mentoring</b><span>Guidance for contests, projects and theses</span></div></li>
+          </ul>
+        </div>
+        <div class="courses glass reveal">
+          <h3><i class="fa-solid fa-chalkboard-user"></i> Courses I can teach</h3>
+          <div class="course-list">
+            <span>Structured Programming (C)</span><span>Object Oriented Programming (C++/Java)</span>
+            <span>Data Structures</span><span>Algorithms</span><span>Artificial Intelligence</span>
+            <span>Machine Learning</span><span>Data Mining</span><span>Database Management Systems</span>
+            <span>Software Engineering</span><span>Mobile App Development</span><span>Web Programming</span>
+            <span>Statistics for Data Science</span>
+          </div>
+          <h3 class="mt"><i class="fa-solid fa-lightbulb"></i> Supervision interests</h3>
+          <div class="course-list alt">
+            <span>Medical AI</span><span>Explainable AI</span><span>Clinical Decision Support</span><span>Educational Data Mining</span><span>Mental Health Analytics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">05 · Projects</span>
+        <h2>Things I have <span class="grad">built</span></h2>
+      </div>
+      <div class="projects">
+        <article class="project glass tilt reveal featured">
+          <div class="p-banner"><i class="fa-solid fa-brain"></i><span class="date">2026</span></div>
+          <h3>Depression Diagnostic System</h3>
+          <p>Explainable depression severity prediction with a stacked ensemble reaching <b>98.12% accuracy</b>. Bayesian optimization, cross-validation, stress testing and SHAP/LIME explanations.</p>
+          <div class="tags"><span>Python</span><span>Scikit-learn</span><span>CatBoost</span><span>SHAP</span><span>LIME</span><span>Streamlit</span></div>
+          <a href="https://depression-dss.streamlit.app/" target="_blank" rel="noopener" class="p-link">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+        <article class="project glass tilt reveal">
+          <div class="p-banner"><i class="fa-solid fa-comments"></i><span class="date">Jan – Jun 2025</span></div>
+          <h3>HSTU S&amp;T Hub: Real-Time Communication</h3>
+          <p>Academic communication platform for teachers and CRs with room allocation, real-time messaging, role-based access and an AI chatbot. <b>Divisional project winner.</b></p>
+          <div class="tags"><span>Flutter</span><span>Supabase</span><span>Firebase</span></div>
+          <a href="https://github.com/Najma-Lopa/Room-Allocation" target="_blank" rel="noopener" class="p-link"><i class="fa-brands fa-github"></i> Source</a>
+        </article>
+
+        <article class="project glass tilt reveal">
+          <div class="p-banner"><i class="fa-solid fa-clipboard-list"></i><span class="date">Jun – Aug 2026</span></div>
+          <h3>HSTU Student Complaint Management</h3>
+          <p>Complaint platform with unique tracking IDs, real-time status updates, student feedback and an admin dashboard.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span></div>
+          <a href="https://student-complaint-management-system2.onrender.com" target="_blank" rel="noopener" class="p-link">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+        <article class="project glass tilt reveal">
+          <div class="p-banner"><i class="fa-solid fa-cloud"></i><span class="date">May – Jul 2026</span></div>
+          <h3>Personal Local Cloud Storage</h3>
+          <p>Local cloud with secure file storage, QR/IP-based access, folder management, file recovery and encrypted external sharing via Ngrok.</p>
+          <div class="tags"><span>Python</span><span>FastAPI</span><span>MySQL</span><span>JavaScript</span><span>Ngrok</span></div>
+          <a href="https://github.com/SultanMahamudOpu/Cloud-Computing-4-II-project---Personal-Cloud" target="_blank" rel="noopener" class="p-link"><i class="fa-brands fa-github"></i> Source</a>
+        </article>
+
+        <article class="project glass tilt reveal">
+          <div class="p-banner"><i class="fa-solid fa-earth-asia"></i><span class="date">Nov 2024</span></div>
+          <h3>World Clock &amp; Time Zone Converter</h3>
+          <p>Cross-platform world clock with real-time time zone conversion, comparisons, dark/light themes and responsive UI.</p>
+          <div class="tags"><span>Flutter</span><span>Dart</span><span>Time Zone API</span></div>
+          <a href="https://world-clock-dblx.onrender.com" target="_blank" rel="noopener" class="p-link">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+        <article class="project glass tilt reveal">
+          <div class="p-banner"><i class="fa-solid fa-building-columns"></i><span class="date">Aug – Nov 2024</span></div>
+          <h3>HSTU Classroom Allocation System</h3>
+          <p>JavaFX desktop app for time-slot-based classroom allocation, conflict prevention and room management.</p>
+          <div class="tags"><span>Java</span><span>JavaFX</span><span>MySQL</span></div>
+          <a href="https://github.com/Najma-Lopa/Classroom-Allocation-System" target="_blank" rel="noopener" class="p-link"><i class="fa-brands fa-github"></i> Source</a>
+        </article>
+
+        <article class="project glass tilt reveal">
+          <div class="p-banner"><i class="fa-solid fa-compass"></i><span class="date">Jan – Jun 2024</span></div>
+          <h3>IT Job Guide Line</h3>
+          <p>Interactive career guidance system with personalized job recommendations, skill exploration and resource management.</p>
+          <div class="tags"><span>Java</span><span>JavaFX</span></div>
+          <a href="https://github.com/Najma-Lopa/Job-Guide-Line" target="_blank" rel="noopener" class="p-link"><i class="fa-brands fa-github"></i> Source</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= AWARDS & LEADERSHIP ================= -->
+    <section id="awards" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">06 · Recognition</span>
+        <h2>Awards &amp; <span class="grad">leadership</span></h2>
+      </div>
+      <div class="awards-grid">
+        <div class="award glass reveal"><i class="fa-solid fa-medal"></i><div><h4>Honorable Dean's Award (3×)</h4><p>Faculty of CSE, HSTU · 2023, 2024, 2025–2026</p></div></div>
+        <div class="award glass reveal"><i class="fa-solid fa-trophy"></i><div><h4>Winner, Hacktoberfest Hack Day Dinajpur (2026)</h4><p>Best Open-Source AI Project and Overall Winner (team)</p></div></div>
+        <div class="award glass reveal"><i class="fa-solid fa-award"></i><div><h4>Runner-up, Scholars' Summit (2025)</h4><p>XAI-guided early depression detection · Segment A, HSTU Research Society</p></div></div>
+        <div class="award glass reveal"><i class="fa-solid fa-star"></i><div><h4>4th Place, Rangpur Divisional Project Showcasing (2025)</h4><p>HSTU S&amp;T Hub: A Real-Time Communication System</p></div></div>
+        <div class="award glass reveal"><i class="fa-solid fa-code"></i><div><h4>11th Place, Rangpur Divisional Collegiate Programming Contest (2025)</h4><p>Hosted by HSTU</p></div></div>
+        <div class="award glass reveal"><i class="fa-solid fa-code-branch"></i><div><h4>12th Place, Rangpur Divisional Collegiate Programming Contest (2024)</h4><p>Hosted by BRUR</p></div></div>
+        <div class="award glass reveal"><i class="fa-solid fa-laptop-code"></i><div><h4>Participant, KUET Inter-University Programming Contest (2025)</h4><p>Competitive programming</p></div></div>
+      </div>
+
+      <h3 class="sub-title reveal"><i class="fa-solid fa-people-group"></i> Leadership &amp; Activities</h3>
+      <div class="lead-grid">
+        <div class="lead-card glass reveal"><span class="lc-year">2026</span><h4>IEEE Computer Society HSTU SBC</h4><p>Publicity Coordinator</p></div>
+        <div class="lead-card glass reveal"><span class="lc-year">2024 – Present</span><h4>Programmers Arena, HSTU</h4><p>Office Secretary (2025–Present) · Publication &amp; IT Secretary (2025) · Executive Member (2024–25)</p></div>
+        <div class="lead-card glass reveal"><span class="lc-year">2023 – 2024</span><h4>HSTU Research Society</h4><p>Executive Committee Member</p></div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">07 · Skills</span>
+        <h2>Technical <span class="grad">toolkit</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card glass reveal">
+          <h3><i class="fa-solid fa-terminal"></i> Programming</h3>
+          <div class="bar"><span>Python</span><div><i style="--w:92%"></i></div></div>
+          <div class="bar"><span>C / C++</span><div><i style="--w:85%"></i></div></div>
+          <div class="bar"><span>Java</span><div><i style="--w:82%"></i></div></div>
+          <div class="bar"><span>Dart</span><div><i style="--w:75%"></i></div></div>
+        </div>
+        <div class="skill-card glass reveal">
+          <h3><i class="fa-solid fa-robot"></i> Machine Learning</h3>
+          <div class="tags"><span>Classification</span><span>Regression</span><span>Ensemble Learning</span><span>Feature Engineering</span><span>Feature Selection</span><span>Hyperparameter Optimization</span><span>Cross-Validation</span></div>
+        </div>
+        <div class="skill-card glass reveal">
+          <h3><i class="fa-solid fa-microscope"></i> Specialized</h3>
+          <div class="tags"><span>Explainable AI (XAI)</span><span>Stacking Ensemble</span><span>Bayesian Optimization</span><span>Statistical Analysis</span><span>Model Evaluation</span></div>
+        </div>
+        <div class="skill-card glass reveal">
+          <h3><i class="fa-solid fa-network-wired"></i> Deep Learning &amp; NLP</h3>
+          <div class="tags"><span>Neural Networks</span><span>CNN</span><span>RNN</span><span>LSTM</span><span>Transformers</span><span>NLP</span><span>Text Classification</span></div>
+        </div>
+        <div class="skill-card glass reveal">
+          <h3><i class="fa-solid fa-chart-pie"></i> Data Science</h3>
+          <div class="tags"><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>Scikit-learn</span><span>PyTorch</span><span>SHAP</span><span>LIME</span></div>
+        </div>
+        <div class="skill-card glass reveal">
+          <h3><i class="fa-solid fa-layer-group"></i> Web, Frameworks &amp; DB</h3>
+          <div class="tags"><span>HTML5</span><span>CSS3</span><span>FastAPI</span><span>Flutter</span><span>JavaFX</span><span>Streamlit</span><span>MySQL</span><span>Firebase</span><span>Supabase</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REFERENCES ================= -->
+    <section id="references" class="section">
+      <div class="section-head reveal">
+        <span class="kicker">08 · References</span>
+        <h2>Academic <span class="grad">references</span></h2>
+      </div>
+      <div class="refs">
+        <div class="ref glass reveal">
+          <div class="ref-avatar">PB</div>
+          <h4>Pankaj Bhowmik</h4>
+          <p>Assistant Professor, Dept. of CSE<br />Hajee Mohammad Danesh Science &amp; Technology University</p>
+          <p class="rel">Thesis Supervisor, Research Advisor &amp; Collaborator</p>
+          <a href="mailto:pankaj.cshstu@gmail.com"><i class="fa-solid fa-envelope"></i> pankaj.cshstu@gmail.com</a>
+        </div>
+        <div class="ref glass reveal">
+          <div class="ref-avatar">MA</div>
+          <h4>Dr. Masud Ibn Afjal</h4>
+          <p>Professor, Dept. of CSE<br />Hajee Mohammad Danesh Science &amp; Technology University</p>
+          <p class="rel">Thesis Co-Supervisor &amp; Research Advisor</p>
+          <a href="mailto:masud@hstu.ac.bd"><i class="fa-solid fa-envelope"></i> masud@hstu.ac.bd</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section">
+      <div class="contact glass reveal">
+        <div class="contact-text">
+          <span class="kicker">09 · Contact</span>
+          <h2>Let's <span class="grad">connect</span></h2>
+          <p>Open to Lecturer positions, research collaboration and academic opportunities.</p>
+          <ul>
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:najmalopa510@gmail.com">najmalopa510@gmail.com</a></li>
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+8801719131674">+880 1719 131674</a></li>
+            <li><i class="fa-solid fa-location-dot"></i><span>HSTU Campus, Dinajpur, Bangladesh</span></li>
+          </ul>
+        </div>
+        <!-- Replace YOUR_FORM_ID with your Formspree form ID (see README) -->
+        <form class="contact-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="email" placeholder="Your email" required />
+          <input type="text" name="subject" placeholder="Subject" />
+          <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+          <button type="submit" class="btn primary"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Publication modal -->
+  <div class="modal" id="pubModal" aria-hidden="true">
+    <div class="modal-back" data-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button class="modal-x" data-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="m-hero" id="mHero"><img id="mImg" alt="" /><i id="mIcon" class="fa-solid fa-flask"></i><span id="mTag"></span></div>
+      <div class="m-body">
+        <div class="pub-meta" id="mMeta"></div>
+        <h3 id="mTitle"></h3>
+        <p class="authors" id="mAuthors"></p>
+        <p class="venue" id="mVenue"></p>
+        <h4>Summary</h4>
+        <p id="mSummary"></p>
+        <div class="m-links" id="mLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#home" class="top-fab" id="topFab" aria-label="Back to top">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" class="tf-track"/><circle cx="24" cy="24" r="21" class="tf-fill" id="tfFill"/></svg>
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <footer>
+    <p>© <span id="year"></span> Najma Akter Lopa · Built with HTML, CSS &amp; JavaScript</p>
+    <span class="made">Designed for a career in teaching and research</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+  <script src="cursor.js"></script>
+</body>
+</html>
