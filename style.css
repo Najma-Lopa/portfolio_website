@@ -768,8 +768,7 @@ body.loaded .hero-name .hn { opacity: 1; transform: none; filter: none; }
 body.loaded .hero-name .hn:nth-child(2) { transition-delay: .12s; }
 body.loaded .hero-name .hn:nth-child(3) { transition-delay: .24s; }
 .hero-name .grad { position: relative; }
-.hero-name .grad::after { content: ""; position: absolute; left: 0; right: 0; bottom: .05em; height: .08em; border-radius: 4px; background: var(--grad); transform: scaleX(0); transform-origin: left; transition: transform 1s .9s cubic-bezier(.2,.8,.2,1); }
-body.loaded .hero-name .grad::after { transform: scaleX(1); }
+.hero-name .grad::after { content: none; }
 
 /* Orbiting skill icons around the photo */
 .orbit { position: absolute; inset: -46px; border-radius: 50%; border: 1px dashed rgba(168,85,247,.28); animation: spin 28s linear infinite; z-index: 2; pointer-events: none; }
